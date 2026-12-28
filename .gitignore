@@ -1,0 +1,12 @@
+node_modules/
+*.zip
+
+# 排除所有课表备份和改名后的 JSON，仅保留根目录测试配置。
+*.[jJ][sS][oO][nN]
+!/package.json
+
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
